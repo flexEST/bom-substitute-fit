@@ -1,0 +1,13 @@
+# Synthetic kit for a tabletop exhibit. All substitutions are single-piece.
+need badge-blank 1
+need display-insert 1
+need tabletop-stand 1
+stock acrylic-blank 8
+stock paper-insert 2
+stock recycled-blank 4
+stock wood-stand 6
+allow badge-blank acrylic-blank
+allow badge-blank recycled-blank
+allow display-insert acrylic-blank
+allow display-insert paper-insert
+allow tabletop-stand wood-stand
